@@ -1,8 +1,3 @@
-# Sales-forecasting-system
-
-A machine learning-based Sales Forecasting System using Walmart historical sales data. Compares Random Forest and XGBoost Regression to predict weekly sales and evaluate model performance.
-# Walmart Sales Forecasting System
-
 ## Project Overview
 
 The **Walmart Sales Forecasting System** is a machine learning project developed to predict weekly sales using historical Walmart sales data. The project analyses sales patterns and uses regression algorithms to forecast sales based on different factors.
